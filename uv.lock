@@ -709,7 +709,7 @@ dev = [
     { name = "pandas-stubs", specifier = ">=3.0.3.260530" },
     { name = "polars", specifier = ">=2.2.0" },
     { name = "pyarrow", marker = "python_full_version < '3.14'", specifier = ">=26.0.1" },
-    { name = "pyarrow-stubs", marker = "python_full_version < '3.14'", specifier = ">=20.0.0.20260625" },
+    { name = "pyarrow-stubs", marker = "python_full_version < '3.14'", specifier = ">=26.0.1.20261221" },
     { name = "pytest", specifier = ">=9.1.1" },
     { name = "pytest-cov", specifier = ">=7.1.0" },
     { name = "pytest-profiling", specifier = ">=1.8.1" },
@@ -2490,14 +2490,14 @@ wheels = [
 
 [[package]]
 name = "pyarrow-stubs"
-version = "20.0.0.20260625"
+version = "26.0.1.20261221"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyarrow" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ff/7d/a3eadf94131428ec61b44bc40a52acca2b093bf0f6a90a0596c44aa9fe62/pyarrow_stubs-20.0.0.20260625.tar.gz", hash = "sha256:cae81ae0900d0710e5b8a6271fef34ccfacb08663bb5f805d94f129baf13130e", size = 237707, upload-time = "2026-06-25T07:27:47.496Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6f/e7/fbbfa6e00c964cb467e6bb6772b1a320658bfadbae6673b0b53e5507627e/pyarrow_stubs-26.0.1.20261221.tar.gz", hash = "sha256:ac843ab21b0d38d3e7c463710cae5bc43a40222d9789c5a649845ada02495f52", size = 379829, upload-time = "2026-12-21T02:36:26.356Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/29/65/00bb68d5951a1b758646fd33bca1735aebb6d9ed7184f260e1c1d17e6d97/pyarrow_stubs-20.0.0.20260625-py3-none-any.whl", hash = "sha256:26d8b6c0fa9d61ae49ad70d59988d8b88e2fe022cd782dd3333bcd33e6066486", size = 235701, upload-time = "2026-06-25T07:27:48.793Z" },
+    { url = "https://files.pythonhosted.org/packages/ea/5d/4429ef69e05c332822ecbb92bf9b3a7303c266dcc23d33f7659ae3888df7/pyarrow_stubs-26.0.1.20261221-py3-none-any.whl", hash = "sha256:f915ce9e2ee9ed6f8fb5d8af51c613688a8ab1c25b01db9f73044a4edf21440c", size = 247073, upload-time = "2026-12-21T02:36:24.608Z" },
 ]
 
 [[package]]
